@@ -1,0 +1,12 @@
+{
+  "name": "runtime",
+  "version": "1.0.0",
+  "description": "Event Loop",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
